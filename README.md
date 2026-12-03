@@ -1,6 +1,6 @@
 # geomarks_backend
 
-Backend for [Narlot/GeoMarks](https://github.com/narlotl/geomarks). Runs on Firebase.
+Backend for [Narlotl/GeoMarks](https://github.com/narlotl/geomarks). Runs on Firebase.
 
 ## Running
 
